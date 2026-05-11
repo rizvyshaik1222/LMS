@@ -1,2 +1,13 @@
+com\lms\service\QuizServiceTest.class
+com\lms\controller\EnrollmentControllerTest.class
+com\lms\service\ProgressServiceTest.class
+com\lms\service\LessonServiceTest.class
 com\lms\service\AuthServiceTest.class
+com\lms\controller\ProgressControllerTest.class
+com\lms\controller\QuizControllerTest.class
+com\lms\service\EnrollmentServiceTest.class
 com\lms\service\CourseServiceTest.class
+com\lms\controller\CourseControllerTest.class
+com\lms\security\JwtUtilTest.class
+com\lms\controller\AuthControllerTest.class
+com\lms\controller\LessonControllerTest.class

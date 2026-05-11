@@ -1,4 +1,5 @@
 com\lms\controller\AuthController.class
+com\lms\controller\SpaForwardingController.class
 com\lms\service\QuizService.class
 com\lms\dto\EnrollmentDTO.class
 com\lms\dto\ProgressDTO.class
